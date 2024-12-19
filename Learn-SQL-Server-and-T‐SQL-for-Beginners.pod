@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+</head>
+<body>
+    
+    <h1>Learn SQL Server and T-SQL for Beginners</h1>
+
+<img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fpngimg.com%2Fuploads%2Fdatabase%2Fdatabase_PNG14.png&f=1&nofb=1&ipt=0b4f4778ddc09838a02f2e1efd60cf914e14b0e4694e563292469ff1ce94a73f&ipo=images">
+
+    <h2>What is SQL Server?</h2>
+    <p>SQL Server is a <strong>relational database management system (RDBMS)</strong> by Microsoft. It is used to store, manage, and retrieve data efficiently. SQL Server helps organize and analyze large amounts of data, making it essential for businesses.</p>
+
+    <h2>What is T-SQL?</h2>
+    <p>T-SQL (Transact-SQL) is an extension of SQL (Structured Query Language) used in SQL Server. It includes programming features like variables, loops, and error handling, enhancing standard SQL's capabilities.</p>
+
+    <hr>
+
+    <h2>Basic SQL Concepts</h2>
+
+    <h3>1. Create a Database</h3>
+    <pre><code>CREATE DATABASE SchoolDB;
+    </code></pre>
+
+    <h3>2. Use the Database</h3>
+    <pre><code>USE SchoolDB;
+    </code></pre>
+
+    <h3>3. Create a Table</h3>
+    <pre><code>CREATE TABLE Students (
+        StudentID INT PRIMARY KEY,
+        Name NVARCHAR(50),
+        Age INT,
+        Grade NVARCHAR(10)
+    );
+    </code></pre>
+
+    <h3>4. Insert Data</h3>
+    <pre><code>INSERT INTO Students (StudentID, Name, Age, Grade)
+    VALUES (1, 'John Doe', 20, 'A'),
+           (2, 'Jane Smith', 22, 'B');
+    </code></pre>
+
+    <h3>5. Select Data</h3>
+    <pre><code>SELECT * FROM Students;
+    </code></pre>
+
+    <h3>6. Update Data</h3>
+    <pre><code>UPDATE Students
+    SET Grade = 'A+'
+    WHERE StudentID = 2;
+    </code></pre>
+
+    <h3>7. Delete Data</h3>
+    <pre><code>DELETE FROM Students
+    WHERE StudentID = 1;
+    </code></pre>
+
+    <h3>8. Drop Table</h3>
+    <pre><code>DROP TABLE Students;
+    </code></pre>
+
+    <hr>
+
+    <h2>Why Use SQL Server?</h2>
+    <ul>
+        <li><strong>Reliability:</strong> Handles large datasets securely.</li>
+        <li><strong>Scalability:</strong> Grows with your data needs.</li>
+        <li><strong>Advanced Features:</strong> Tools for backups, analytics, and optimization.</li>
+    </ul>
+
+    <h3>Example Query</h3>
+    <p>Find all students aged 21 or older:</p>
+    <pre><code>SELECT Name, Age
+    FROM Students
+    WHERE Age >= 21;
+    </code></pre>
+
+    <hr>
+
+    <h2>Summary</h2>
+    <p>
+        - SQL Server stores and manages data.<br>
+        - T-SQL enhances SQL for advanced tasks.<br>
+        - You can create databases, tables, and manipulate data with CRUD operations (Create, Read, Update, Delete).
+    </p>
+</body>
+</html>
